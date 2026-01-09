@@ -1,0 +1,168 @@
+.education-page-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: wheat;
+  border: 1px;
+  border-radius: 50px;
+  border-color: black;
+  border-style: inset;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* ================== EDUCATION LAYOUT (TIMELINE) ================== */
+.education-layout {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  padding: 40px 30px 40px 19px;
+  width: 95vw;
+  margin: auto;
+}
+
+/* ================== EDUCATION CARD ================== */
+.education-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: #fff8ee;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-left: 6px solid wheat;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover */
+.education-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Alternate layout for rhythm */
+.education-card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+/* ================== MAP SECTION ================== */
+.map-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.map-card {
+  background-color: #fff8ee;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.map-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Map title button */
+.map-title {
+  background-color: wheat;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 6px 12px;
+  border: 1px solid black;
+  margin-bottom: 12px;
+  cursor: default;
+}
+
+/* Map image */
+.map-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid wheat;
+  margin-bottom: 10px;
+}
+
+/* Google map iframe */
+.map-card iframe {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ================== EDUCATION INFO ================== */
+.education-info {
+  flex: 1;
+  text-align: left;
+}
+
+.education-place {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.education-duration {
+  font-size: 16px;
+  color: gray;
+  margin: 6px 0;
+}
+
+.education-program {
+  font-size: 18px;
+  font-weight: 600;
+  background: rgba(245, 222, 179, 0.5);
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+/* Description list */
+.education-info ol {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.education-info li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.education-info li::marker {
+  content: "✔ ";
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 900px) {
+  .education-layout {
+    padding-left: 30px;
+  }
+
+  .education-layout::before {
+    display: none;
+  }
+
+  .education-card,
+  .education-card:nth-child(even) {
+    flex-direction: column;
+  }
+
+  .education-card::before {
+    display: none;
+  }
+
+  .map-card {
+    width: 100%;
+  }
+}

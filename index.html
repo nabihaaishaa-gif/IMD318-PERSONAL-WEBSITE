@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Nabiha's Personal Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="about-me.css">
+    <link rel="stylesheet" href="experience.css">
+    <link rel="stylesheet" href="education.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+    
+<body style="scroll-behavior: smooth;">
+
+<!--Home Page-->
+<div> 
+        <div class="header">
+            <div class="left-header">
+                <a href="#top" class="name-left">&lt;/NABIHA AI'SHA&gt;</a>
+            </div>
+            <div class="mid-header">
+                <a href="#about-me-navi">ABOUT ME</a>
+                <a href="#experience-navi">EXPERIENCE</a>
+                <a href="#education-navi">EDUCATION</a>
+            </div>
+            <div class="right-header">
+                <span id="current-date"></span>
+                <br>
+                <span id="current-time"></span>
+            </div>
+        </div>
+    <div class="body-container">
+        <div class="home-container">
+            <div class="home-border">
+                <div class="aboutme-detail"></div>
+                <div class="aboutme-detail-1"><h1><b>Hello! I'm <span class="name-highlight">Ai'sha!</span></b></h1></div>
+                <div class="aboutme-detail-2"> <i><u>A Diploma student in the final year of Information Management studies at UiTM Rembau.</u></i></div>
+                
+                <div class="socmed-section">
+
+                    <a href="https://www.facebook.com/YourProfile" target="_blank">
+                        <button class="facebook-button">
+                        <img src="image/facebook.png" alt="Facebook">
+                        </button>
+                    </a>
+
+                    <a href="https://www.instagram.com/nabihaaishaa" target="_blank">
+                        <button class="instagram-button">
+                        <img src="image/instagram.png" alt="Instagram">
+                        </button>
+                    </a>
+
+                    <a href="https://www.x.com/YourProfile" target="_blank">
+                        <button class="x-button">
+                        <img src="image/x.png" alt="X">
+                        </button>
+                    </a>
+                </div>
+                  <div class="audio-section">
+                    <button class="audio-btn" onclick="toggleAudio()">🎵 Play / Pause Music Background</button>
+                    <audio id="bgMusic" loop>
+                      <source src="image/audio-1.mp3" type="audio/mp3">
+                    </audio>
+                  </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--About Me-->
+<div>
+<div id="about-me-navi">
+<div class="about-me-header">About Me</div>
+</div>
+<div class="aboutme-section">
+
+    <div class="aboutme-left">
+        <img src="image/nabiha.jpg" alt="Nabiha Ai'sha Ijjas binti Norjasmeen" class="aboutme-photo">
+    </div>
+
+
+    <div class="aboutme-right">
+       <table class="personal-info">
+            <tr>
+                <th>&#128100; Name:</th> 
+                <td>Nabiha Ai'sha Ijjas binti Norjasmeen</td>
+            </tr>
+            <tr>
+                <th>&#127874; Age:</th>  
+                <td>20</td>
+            </tr>
+            <tr>
+                <th>&#128197; Date of Birth:</th>  
+                <td>20<sup>th</sup> of August 2005</td>
+            </tr>
+            <tr>
+                <th>&#127758; Place of Birth:</th> 
+                <td>Kuala Lumpur</td>
+            </tr>
+            <tr>
+                <th>&#127968; Current Residence:</th> 
+                <td>Bukit Jelutong, Shah Alam</td>
+            </tr>
+            <tr>
+                <th>&#127987; Nationality:</th>  
+                <td>Malaysian</td>
+            </tr>
+            <tr>
+                <th>&#128102; Gender:</th>  
+                <td>Female</td>
+            </tr>
+        </table>
+<div class="gallery-button-container">
+  <a href="gallery.html" class="gallery-button">Click to View Gallery →</a>
+</div>
+
+    </div>
+</div>
+</div>
+
+<!--Experience-->
+<div>
+    <div id="experience-navi">
+    <div class="experience-page-header">Experience</div>
+    <div class="experience-page-section"></div>
+    <div class="experience-layout">
+
+         <div class="experience-preview"> 
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="image/experience1.png">
+            </div>
+                <div class="experience-grid"> 
+                        <div class="experience-info">
+                            <p class="experience-place">Home Baker @ Clover</p>
+                            <p class="experience-duration">2023</p>
+                                <ul class="experience-descriptions">
+                                <li>Provided friendly customer service and assisted customers daily.</li>
+                                <li>Took and processed orders accurately, including special requests.</li>
+                                <li>Maintained cleanliness and hygiene of service and dining areas.</li>
+                                </ul>
+                        </div>
+                </div>
+        </div>
+        
+        <div class="experience-preview"> 
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="image/experience2.jpeg">
+            </div>
+                <div class="experience-grid"> 
+                        <div class="experience-info">
+                            <p class="experience-place">Hulkery Cafe</p>
+                            <p class="experience-duration">2024</p>
+                                <ul class="experience-description">
+                                    <li>Greeted customers, presented menus, and answered menu-related questions.</li>
+                                    <li>Ensured cleanliness of dining areas, including table setup and restocking.</li>
+                                    <li>Served food and beverages promptly while handling customer concerns professionally.</li>
+                                </ul>
+                        </div>
+                </div>
+        </div>
+
+        <div class="experience-preview"> 
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="image/experience3.png">
+            </div>
+                <div class="experience-grid"> 
+                        <div class="experience-info">
+                            <p class="experience-place">Karangkraf Mall</p>
+                            <p class="experience-duration">2024</p>
+                                <ol class="experience-description">
+                                        <li>Packed and organized items efficiently to prevent damage during delivery.</li>
+                                        <li>Inspected packages to ensure proper sealing and quality standards.</li>
+                                        <li>Coordinated with shipping staff to ensure timely shipment.</li>
+                                </ol>
+                        </div>
+                </div>
+        </div>
+        </div>
+    </div>
+</div>
+
+<!--Education-->
+<div>
+    <div id="education-navi">
+    <div class="education-page-header">Education</div>
+    
+    <div class="education-layout">
+
+                <div class="education-card">
+            <div id="map-section">
+              <div class="map-grid">
+                <div class="map-card">
+                  <button class="map-title">SMK SEKSYEN 9</button>
+
+                  <img src="image/education1.jpeg" alt="UiTM REMBAU Campus Map"
+                      usemap="#uitmMap" width="300" height="180" style="border-radius:12px; border:2px solid wheat;">
+
+                  <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.021730031363!2d101.51949427473004!3d3.088872396886759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc5276632b4353%3A0xaa5f28a86928b203!2sSMK%20Seksyen%209!5e0!3m2!1sen!2smy!4v1767882169628!5m2!1sen!2smy">
+                  </iframe>
+                </div>
+              </div>
+            </div>
+            <div class="education-info">
+                <p class="education-place">SMK SEKSYEN 9</p>
+                <p class="education-duration">2018 – 2023</p>
+                <p class="education-program">Sijil Pelajaran Malaysia (SPM)</p>
+                <ol type="1">
+<li>Successfully completed secondary education, fulfilling all academic requirements under the national curriculum.</li>
+<li>Actively participated in various co-curricular activities, contributing to personal development, teamwork, and leadership skills.</li>
+<li>Demonstrated discipline and responsibility through consistent attendance and active involvement in school programmes.</li>
+                </ol>
+            </div>
+        </div>
+
+          <div class="education-card">
+            <div id="map-section">
+              <div class="map-grid">
+                <div class="map-card">
+                  <button class="map-title">UiTM REMBAU</button>
+
+                  <img src="image/education2.jpg" alt="UiTM REMBAU Campus Map"
+                      usemap="#uitmMap" width="300" height="180" style="border-radius:12px; border:2px solid wheat;">
+
+                  <map name="uitmMap">
+                    <area shape="rect" coords="0,0,150,180" 
+                          href="https://www.uitm.edu.my" 
+                          target="_blank" 
+                          alt="UiTM Official Website">
+
+                    <area shape="rect" coords="150,0,300,180" 
+                          href="https://www.google.com/maps?q=UiTM+Rembau" 
+                          target="_blank" 
+                          alt="UiTM Segamat on Google Maps">
+                  </map>
+
+                  <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3985.987696842142!2d102.06037517472777!3d2.5109065974676352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cdfd8ea33825ad%3A0x5aa3255f8a169f1c!2sUiTM%20Rembau!5e0!3m2!1sen!2smy!4v1767882351986!5m2!1sen!2smy"> 
+                  </iframe>
+                </div>
+              </div>
+            </div>
+            <div class="education-info">
+                <p class="education-place"><abbr title="Universiti Teknologi MARA">UiTM</abbr> REMBAU</p>
+                <p class="education-duration">2023 – Present</p>
+                <p class="education-program">Diploma in Information Management (SI110)</p>
+                <ol type="1">
+<li>
+  Relevant courses: Information and Communication Technology Application, Foundation of Records Management, Computer System Operation, Social Media Literacy, Programming, Cataloging, Electronic Publishing, Archives Administration, and Web Content & Design.
+</li>
+<li>
+  Actively involved in academic projects that required research, information organisation, digital content creation, and collaborative work, contributing to the development of practical and analytical skills.
+</li>
+<li>
+  Applied theoretical knowledge gained from coursework to hands-on assignments, enhancing understanding of information management practices and systems.
+</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer Section -->
+<div> 
+<footer class="footer-section">
+  <div class="footer-container">
+
+    <div class="footer-item">
+      <a href="mailto:zafirhusaini@yahoo.com">nabihaaishaa@yahoo.com</a>
+    </div>
+
+    <div class="footer-item">
+    <p>&#9656;</p>
+    </div>
+
+    <div class="footer-item">
+      <a href="tel:+60123456789">+60 12-345 6789</a>
+    </div>
+
+    <div class="footer-item">
+    <p>&#9656;</p>
+    </div>
+
+    <div class="footer-item">
+      © 2025 Nabiha Ai'sha Ijjas Norjasmeen
+    </div>
+
+    <div class="footer-item">
+    <p>&#9656;</p>
+    </div>
+
+    <div class="footer-item">
+      Website created on 6/1/2026.
+    </div>
+
+  </div>
+</footer>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

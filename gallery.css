@@ -1,0 +1,122 @@
+html, body {
+  height: 100%;
+}
+
+body {
+background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=80");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff8ee;
+}
+
+/* ================= PAGE HEADER ================= */
+.gallery-page-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: wheat;
+    border: 1px;
+    border-radius: 50px;
+    border-color: black;
+    border-style: inset;   
+    text-align: center; 
+    font-size: 20px;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+}
+
+/* ================= BACK BUTTON ================= */
+.back-button-container {
+  text-align: left;
+  margin-bottom: 10px;
+  margin-left: 50px;
+  margin-top: 30px;
+}
+
+.back-button {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 20px;
+  background-color: #f3d9a4;
+  color: #333;
+  border: 1px solid #b78b4b;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ================= GALLERY SECTION ================= */
+.gallery-page-section {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ================= GRID LAYOUT ================= */
+.gallery-layout {
+  width: 95vw;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* ================= GALLERY CARD ================= */
+.gallery-item {
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 260px; /* FORCE SAME SIZE */
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ================= IMAGE ================= */
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ================= VIDEO ================= */
+.gallery-video {
+  cursor: default;
+}
+
+.gallery-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ================= SCROLL ANIMATION SAFETY ================= */
+.gallery-item,
+.gallery-video {
+  opacity: 1;
+}
